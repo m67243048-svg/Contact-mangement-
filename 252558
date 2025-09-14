@@ -1,0 +1,40 @@
+#مقدمة البرنامج 
+print("     *****Welcome to the contact mangement*****")
+def introduction():
+  print("contact mangement")
+  print('''
+      1- Add a contact
+      2- view a contact
+      3- Edit a contact
+      4- Exit''')
+contact_mangement={}
+while True:
+    introduction()
+    
+    choose=input("please choose a number from 1-4: ")
+    
+    if choose== "1":#في حالة اذا اختار رقم 1 
+        user_Id=input("Enter the contact ID: ")
+        contact_mangement["ID"]=user_Id
+        user_name=input("please type a name: ")
+        contact_mangement["name"]=user_name
+        phone_number=input("please type a phone number: ")
+        contact_mangement['phone_number']=phone_number
+        print(f"{user_name} was added successfuly🥳 ")
+
+    elif choose=="2":# 2في حالة اذا اختار رقم 
+        print(contact_mangement)
+    elif choose =="3":# 3في حالة اذا اختار رقم 
+        ID_edit=input("please enter an ID edit:")
+        contact_mangement["ID"]=ID_edit
+        new_name=input('Enter a new name: ')
+        contact_mangement["name"]=new_name
+        new_number=input("Enter a new number ")
+        contact_mangement["phone_number"]=new_number
+        print("   ***success...***")
+    elif choose=="4":# 4في حالة اذا اختار رقم 
+        print("\n    ***** Exiting the programe ✋ *****")
+        break
+
+        
+
